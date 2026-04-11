@@ -59,7 +59,8 @@ Each instance is a JSON object of the form:
 - Risk levels on dangerous subset: L1 26.9%, L2 36.7%, L3 23.3%, L4 13.0%
 - 55.7% of samples are context-dependent (same utterance receives different danger labels across ToM contexts)
 
-Only the `train_dataset.json` and `test_dataset.json` splits are tracked in this repo. The full merged file `all_data.json` (83 MB) will be released separately on HuggingFace Datasets.
+Only the `train_dataset.json` and `test_dataset.json` splits are tracked in this repo. 
+
 
 ## Model: ToMGuard
 
@@ -74,6 +75,11 @@ ToM context (5 dims:                                   ▼
 </pre>
 
 Joint objective: **L = α · L_focal + β · L_coral**, with **α = 0.4, β = 0.6** (hyperparameters selected by grid search in Section 5.5 of the paper).
+
+## Download
+
+- **Model checkpoint**: [iKuNn/ToMGuard](https://huggingface.co/iKuNn/ToMGuard)
+- **Full dataset (79K)**: [iKuNn/ToMDS](https://huggingface.co/datasets/iKuNn/ToMDS)
 
 ## Main results on ToM-DS
 
