@@ -1,0 +1,97 @@
+{
+  "all_configs": [
+    {
+      "config": {
+        "alpha": 0.3,
+        "beta": 0.7,
+        "name": "risk_focused"
+      },
+      "metrics": {
+        "binary_acc": 0.9179123384849253,
+        "binary_f1": 0.9079022171688459,
+        "binary_precision": 0.9209919261822376,
+        "binary_recall": 0.8951793721973094,
+        "binary_auroc": 0.9746127803727176,
+        "binary_auprc": 0.9686075861447543,
+        "risk_acc": 0.6947869955156951,
+        "risk_macro_f1": 0.7052468740389006,
+        "risk_weighted_f1": 0.6947994439114468,
+        "risk_qwk": 0.8100453508162788
+      }
+    },
+    {
+      "config": {
+        "alpha": 0.4,
+        "beta": 0.6,
+        "name": "risk_preferred"
+      },
+      "metrics": {
+        "binary_acc": 0.9196858373448189,
+        "binary_f1": 0.9105025409373235,
+        "binary_precision": 0.9172354948805461,
+        "binary_recall": 0.9038677130044843,
+        "binary_auroc": 0.9746673311233154,
+        "binary_auprc": 0.9670902607513543,
+        "risk_acc": 0.6961883408071748,
+        "risk_macro_f1": 0.7081899540138687,
+        "risk_weighted_f1": 0.6965825358890876,
+        "risk_qwk": 0.8089865783605485
+      }
+    },
+    {
+      "config": {
+        "alpha": 0.45,
+        "beta": 0.55,
+        "name": "slight_risk"
+      },
+      "metrics": {
+        "binary_acc": 0.9232328350646061,
+        "binary_f1": 0.9149593039573394,
+        "binary_precision": 0.9162450815064643,
+        "binary_recall": 0.9136771300448431,
+        "binary_auroc": 0.9747937307841419,
+        "binary_auprc": 0.9669088837039446,
+        "risk_acc": 0.6933856502242153,
+        "risk_macro_f1": 0.7045617051280989,
+        "risk_weighted_f1": 0.6935713476915578,
+        "risk_qwk": 0.8038625432970465
+      }
+    },
+    {
+      "config": {
+        "alpha": 0.5,
+        "beta": 0.5,
+        "name": "balanced_v20"
+      },
+      "metrics": {
+        "binary_acc": 0.9160121611350392,
+        "binary_f1": 0.9050823192555476,
+        "binary_precision": 0.9250804799531753,
+        "binary_recall": 0.8859304932735426,
+        "binary_auroc": 0.9767081252371208,
+        "binary_auprc": 0.9721414841274628,
+        "risk_acc": 0.6572309417040358,
+        "risk_macro_f1": 0.6758166383771372,
+        "risk_weighted_f1": 0.6503721471599501,
+        "risk_qwk": 0.7949088900395438
+      }
+    }
+  ],
+  "best_config": {
+    "alpha": 0.4,
+    "beta": 0.6,
+    "name": "risk_preferred"
+  },
+  "best_metrics": {
+    "binary_acc": 0.9196858373448189,
+    "binary_f1": 0.9105025409373235,
+    "binary_precision": 0.9172354948805461,
+    "binary_recall": 0.9038677130044843,
+    "binary_auroc": 0.9746673311233154,
+    "binary_auprc": 0.9670902607513543,
+    "risk_acc": 0.6961883408071748,
+    "risk_macro_f1": 0.7081899540138687,
+    "risk_weighted_f1": 0.6965825358890876,
+    "risk_qwk": 0.8089865783605485
+  }
+}

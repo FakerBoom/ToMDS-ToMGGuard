@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDEs / editors
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Model checkpoints (too large for GitHub — host on HuggingFace / release assets)
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Full merged dataset (83 MB) — host separately on HuggingFace Datasets.
+# The train / test splits are still tracked under ToMDS/.
+ToMDS/all_data.json
+
+# Logs / temporary outputs
+*.log
+/tmp/
+runs/
+wandb/
